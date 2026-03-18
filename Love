@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Noor ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #000000, #1a001a);
+      color: white;
+      text-align: center;
+      font-family: Arial;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 50px;
+      color: pink;
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 18px;
+      width: 80%;
+      margin: auto;
+    }
+
+    button {
+      padding: 12px 20px;
+      background: pink;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 20px;
+    }
+
+    img {
+      width: 220px;
+      border-radius: 20px;
+      margin-top: 20px;
+    }
+
+    .heart {
+      position: absolute;
+      color: red;
+      animation: float 5s linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh); opacity: 1; }
+      100% { transform: translateY(-10vh); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>For Noor ❤️</h1>
+
+  <p>Click the button 💌</p>
+
+  <!-- الصورة -->
+  <img src="https://i.imgur.com/8Km9tLL.png" alt="Noor">
+
+  <br>
+
+  <button onclick="showMessage()">Open my heart 💖</button>
+
+  <p id="message"></p>
+
+  <!-- الأغنية -->
+  <iframe width="0" height="0" 
+    src="https://www.youtube.com/embed/1V4AscLidWg?autoplay=1&loop=1&playlist=1V4AscLidWg">
+  </iframe>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerHTML =
+      "For my angel, you’re not just a part of my life… you are my whole world, my peace, and the reason behind every smile I have. I love you more than words can ever explain.";
+    }
+
+    setInterval(() => {
+      let heart = document.createElement("div");
+      heart.innerHTML = "❤️";
+      heart.className = "heart";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 20 + "px";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }, 300);
+  </script>
+
+</body>
+</html>
